@@ -1,13 +1,14 @@
 # Vault-X
 
-A modern password & passphrase generator and strength analyzer built with **React**, **TypeScript**, **Vite**, and **Tailwind CSS**.
+A modern client-side password & passphrase generator and strength analyzer built with **React 19**, **TypeScript**, **Vite**, and **Tailwind CSS**.
 
 ## Features
 
-- **Cryptographic Password Generation** — Client-side random generation (`crypto.ts`) with customizable character sets and length.
-- **Passphrase Support** — Wordlist-based passphrase generation (`wordlist.ts`).
-- **Strength Meter & Analyzer** — Real-time password strength evaluation (`StrengthMeter.tsx`, `PasswordAnalyzer.tsx`).
-- **Generation History** — Quick access to recently generated passwords (`PasswordHistoryList.tsx`).
+- **Cryptographic Generation** — Client-side random password generation (`crypto.ts`) with configurable length, character sets, and exclusion of similar/ambiguous characters.
+- **Passphrase Mode** — Wordlist-based passphrase generator with customizable word count and separator (`wordlist.ts`).
+- **Batch Generation** — Generate multiple passwords at once for quick provisioning.
+- **Real-Time Strength Analyzer** — Live entropy/strength meter and detailed password analysis (`StrengthMeter`, `PasswordAnalyzer`).
+- **Clipboard Auto-Clear & History** — 30-second automatic clipboard clearing countdown, reveal/scramble toggle, and session generation history (`PasswordHistoryList`).
 
 ## Tech Stack
 
