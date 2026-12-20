@@ -2,6 +2,8 @@
 
 A modern client-side password & passphrase generator and strength analyzer built with **React 19**, **TypeScript**, **Vite**, and **Tailwind CSS**.
 
+![Vault-X Screenshot](docs/screenshot.png)
+
 ## Features
 
 - **Cryptographic Generation** — Client-side random password generation (`crypto.ts`) with configurable length, character sets, and exclusion of similar/ambiguous characters.
