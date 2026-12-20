@@ -2,7 +2,18 @@
 
 A modern client-side password & passphrase generator and strength analyzer built with **React 19**, **TypeScript**, **Vite**, and **Tailwind CSS**.
 
-![Vault-X Screenshot](docs/screenshot.png)
+## Screenshots
+
+| Generator & Strength Meter | Passphrase Mode & Analyzer |
+| :---: | :---: |
+| ![Vault-X Generator](docs/screenshot.png) | ![Vault-X Passphrase & Analyzer](docs/screenshot-passphrase.png) |
+
+<details>
+<summary><strong>More screenshots: Vault Preset & Batch Generation (LOT ×5)</strong></summary>
+
+![Vault-X Batch Generation](docs/screenshot-batch.png)
+
+</details>
 
 ## Features
 
