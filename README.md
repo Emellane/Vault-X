@@ -1,6 +1,18 @@
+<div align="center">
+
 # Vault-X
 
-A modern client-side password & passphrase generator and strength analyzer built with **React 19**, **TypeScript**, **Vite**, and **Tailwind CSS**.
+**Client-side cryptographic password & passphrase generator and real-time strength analyzer**
+
+[![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.8-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Vite](https://img.shields.io/badge/Vite-6.x-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind-4.x-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
+[![GitHub stars](https://img.shields.io/github/stars/Emellane/Vault-X?style=for-the-badge&color=1e293b)](https://github.com/Emellane/Vault-X/stargazers)
+
+</div>
+
+---
 
 ## Screenshots
 
@@ -15,30 +27,39 @@ A modern client-side password & passphrase generator and strength analyzer built
 
 </details>
 
-## Features
+---
 
-- **Cryptographic Generation** — Client-side random password generation (`crypto.ts`) with configurable length, character sets, and exclusion of similar/ambiguous characters.
-- **Passphrase Mode** — Wordlist-based passphrase generator with customizable word count and separator (`wordlist.ts`).
-- **Batch Generation** — Generate multiple passwords at once for quick provisioning.
-- **Real-Time Strength Analyzer** — Live entropy/strength meter and detailed password analysis (`StrengthMeter`, `PasswordAnalyzer`).
-- **Clipboard Auto-Clear & History** — 30-second automatic clipboard clearing countdown, reveal/scramble toggle, and session generation history (`PasswordHistoryList`).
+## Key Features
+
+- **100% Client-Side CSPRNG** — Uses `crypto.getRandomValues` (`src/utils/crypto.ts`) with unbiased rejection sampling; passwords never leave your browser.
+- **Random & Passphrase Modes** — Configurable character sets, ambiguous/similar character filters, and French mnemonic passphrases (`src/data/wordlist.ts`).
+- **Batch Generation (`LOT ×5`)** — Generate and copy multiple high-entropy keys in one click.
+- **Real-Time Strength Analyzer** — Live entropy calculation (bits), crack-time estimation, and security recommendations (`StrengthMeter.tsx`, `PasswordAnalyzer.tsx`).
+- **Clipboard Auto-Clear & History** — 30-second automatic clipboard clearing countdown, reveal/scramble toggle, keyboard shortcuts, and local session history (`PasswordHistoryList.tsx`).
+
+---
 
 ## Tech Stack
 
-- **Frontend:** React 19, TypeScript, Vite, Tailwind CSS, Motion, Lucide Icons
+| Layer | Technologies |
+| :--- | :--- |
+| **UI & Animation** | React 19, TypeScript, Tailwind CSS 4, Motion, Lucide Icons |
+| **Build Tooling** | Vite 6, TypeScript `~5.8` |
 
-## Getting Started
+---
 
-1. Clone the repository:
+## Quick Start
+
+1. **Clone the repository**
    ```bash
    git clone https://github.com/Emellane/Vault-X.git
    cd Vault-X
    ```
-2. Install dependencies:
+2. **Install dependencies**
    ```bash
    npm install
    ```
-3. Start the development server:
+3. **Start the development server**
    ```bash
    npm run dev
    ```
