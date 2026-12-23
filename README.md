@@ -56,7 +56,7 @@
 
 ### Primary Capabilities
 - **Unbiased CSPRNG Generation** — Uses `window.crypto.getRandomValues` with rejection sampling (`src/utils/crypto.ts`) to avoid modulo bias.
-- **Quick Presets** — One-click profiles (*Coffre-fort 32 car.*, *Facile à lire*, *Phrase de passe*, *Code PIN*).
+- **Quick Presets** — One-click profiles (*Vault 32-char*, *Easy to read*, *Passphrase*, *PIN code*).
 - **Random & Mnemonic Modes** — Customize length, uppercase/lowercase/numbers/symbols, exclude similar/ambiguous glyphs, or generate French word-based passphrases (`src/data/wordlist.ts`).
 - **Real-Time Strength & Entropy Meter** — Computes entropy in bits, brute-force crack-time estimates, and actionable recommendations (`StrengthMeter.tsx`).
 
